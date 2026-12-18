@@ -40,6 +40,8 @@
 
 <!-- BLOG-POST-LIST:START -->
 - [在不装任何依赖的情况下，造一台 2003 年的未来电脑](https://jamie-os-2026.netlify.app/#/post/2003-future-os) (2026-12-17)
+- [写给 2026 年的时空来信](https://jamie-os-2026.netlify.app/#/post/letter-to-2026) (2026-12-12)
+
 <!-- BLOG-POST-LIST:END -->
 
 <h2 align="center">Quantum Activity · 提交贪吃蛇</h2>
