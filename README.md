@@ -57,5 +57,5 @@
 </div>
 
 <div align="center">
-  <sub>&gt; 现在可以安全地浏览我的仓库了 · Designed in 2003, Running in 2026</sub>
+  <sub>> 现在可以安全地浏览我的仓库了 · Designed in 2003, Running in 2026</sub>
 </div>
