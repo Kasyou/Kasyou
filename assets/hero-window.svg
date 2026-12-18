@@ -1,0 +1,526 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">BackToTheFuture OS 2026 — Jamie (Kasyou)</title>
+  <desc id="heroDesc">A 2003 Luna-style desktop window with a Frutiger Aero sky, green hills and rising glass bubbles. Text reads: Hi, I'm Jamie (Kasyou). Frontend Developer · Retro-Futurism and Creative Web. 把未来过成过去想象中的样子. Power On OS 2026.</desc>
+
+  <defs>
+    <clipPath id="winClip">
+      <rect x="17" y="9" width="926" height="270" rx="7.5"/>
+    </clipPath>
+    <clipPath id="contentClip">
+      <rect x="17" y="43" width="926" height="204"/>
+    </clipPath>
+
+    <filter id="windowShadow" x="0" y="0" width="960" height="290" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="btnShadow" x="-25%" y="-60%" width="150%" height="240%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="startShadow" x="-20%" y="-30%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="1.6"/>
+    </filter>
+
+    <!-- Window chrome -->
+    <linearGradient id="frameGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a9cf7"/>
+      <stop offset="0.45" stop-color="#0b5be0"/>
+      <stop offset="1" stop-color="#003fa8"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4aa3ff"/>
+      <stop offset="0.12" stop-color="#1a78f0"/>
+      <stop offset="0.52" stop-color="#0058e6"/>
+      <stop offset="0.88" stop-color="#0048c4"/>
+      <stop offset="1" stop-color="#003fa8"/>
+    </linearGradient>
+    <linearGradient id="titleShine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="winBtnBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dbdff"/>
+      <stop offset="0.46" stop-color="#2b7df0"/>
+      <stop offset="1" stop-color="#0a54cc"/>
+    </linearGradient>
+    <linearGradient id="winBtnRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb3a5"/>
+      <stop offset="0.46" stop-color="#ea4b32"/>
+      <stop offset="1" stop-color="#b32310"/>
+    </linearGradient>
+
+    <!-- Original four-colour glass halo emblem -->
+    <radialGradient id="logoPlate" cx="0.34" cy="0.24" r="0.9">
+      <stop offset="0" stop-color="#3a8ed2"/>
+      <stop offset="0.5" stop-color="#123f7b"/>
+      <stop offset="1" stop-color="#061c41"/>
+    </radialGradient>
+    <radialGradient id="logoHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c9f1ff" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8fd8ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Frutiger Aero sky -->
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2fa6e8"/>
+      <stop offset="0.24" stop-color="#59c4f4"/>
+      <stop offset="0.56" stop-color="#94dffa"/>
+      <stop offset="0.82" stop-color="#c9f2ff"/>
+      <stop offset="1" stop-color="#e7faff"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.78"/>
+      <stop offset="0.36" stop-color="#dcf8ff" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#c4f2ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leftGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#dff9ff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#dff9ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waveTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft green hills -->
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c6f29a"/>
+      <stop offset="1" stop-color="#73d27d"/>
+    </linearGradient>
+    <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#91e07c"/>
+      <stop offset="1" stop-color="#4dbf69"/>
+    </linearGradient>
+    <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5dcc69"/>
+      <stop offset="1" stop-color="#2c9f50"/>
+    </linearGradient>
+    <linearGradient id="hillRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <!-- Glass bubbles -->
+    <radialGradient id="bubbleFill" cx="0.32" cy="0.26" r="0.84">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="0.24" stop-color="#f2fcff" stop-opacity="0.3"/>
+      <stop offset="0.6" stop-color="#c2f0ff" stop-opacity="0.13"/>
+      <stop offset="0.88" stop-color="#8bdbfb" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.46"/>
+    </radialGradient>
+    <linearGradient id="bubbleEdge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="0.38" stop-color="#d5f7ff" stop-opacity="0.45"/>
+      <stop offset="0.72" stop-color="#7ad9fb" stop-opacity="0.58"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.86"/>
+    </linearGradient>
+    <radialGradient id="bubbleGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e4faff" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#b8f0ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Glass power button -->
+    <radialGradient id="btnGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f2fdff" stop-opacity="0.7"/>
+      <stop offset="0.55" stop-color="#b9f0ff" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#b9f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="powerBtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ebfcff"/>
+      <stop offset="0.16" stop-color="#88dbfb"/>
+      <stop offset="0.44" stop-color="#269fe7"/>
+      <stop offset="0.76" stop-color="#0b77c8"/>
+      <stop offset="1" stop-color="#06529c"/>
+    </linearGradient>
+    <linearGradient id="btnRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="0.5" stop-color="#e1f9ff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#a9e7ff" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="btnGloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tagAccent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#57d9ff"/>
+      <stop offset="1" stop-color="#38cc7c"/>
+    </linearGradient>
+
+    <!-- Taskbar -->
+    <linearGradient id="taskGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f9bf7"/>
+      <stop offset="0.1" stop-color="#2b70e8"/>
+      <stop offset="0.46" stop-color="#245edb"/>
+      <stop offset="0.88" stop-color="#1d51c6"/>
+      <stop offset="1" stop-color="#173f9e"/>
+    </linearGradient>
+    <linearGradient id="startGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b4f4b7"/>
+      <stop offset="0.14" stop-color="#67dd71"/>
+      <stop offset="0.44" stop-color="#38b44b"/>
+      <stop offset="0.82" stop-color="#248f37"/>
+      <stop offset="1" stop-color="#1c7b2f"/>
+    </linearGradient>
+    <linearGradient id="glossWhite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="taskTabGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#448bf0"/>
+      <stop offset="0.55" stop-color="#2d6fdf"/>
+      <stop offset="1" stop-color="#235bc8"/>
+    </linearGradient>
+    <linearGradient id="trayGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2bb4f8"/>
+      <stop offset="0.42" stop-color="#1391e3"/>
+      <stop offset="1" stop-color="#0c78c9"/>
+    </linearGradient>
+  </defs>
+
+  <style><![CDATA[
+    .title-text {
+      font-family: Tahoma, Verdana, "Segoe UI", "Microsoft YaHei", sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      text-shadow: 0 1px 1px rgba(0, 20, 75, 0.6);
+    }
+    .kicker {
+      font-family: Tahoma, Verdana, "Segoe UI", sans-serif;
+      font-size: 10.2px;
+      font-weight: 700;
+      letter-spacing: 1.45px;
+    }
+    .headline {
+      font-family: "Segoe UI", Tahoma, Verdana, "Microsoft YaHei", "PingFang SC", sans-serif;
+      font-size: 35px;
+      font-weight: 800;
+      letter-spacing: -0.7px;
+    }
+    .subtitle {
+      font-family: Tahoma, Verdana, "Segoe UI", "Microsoft YaHei", sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.05px;
+    }
+    .tagline {
+      font-family: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Segoe UI", sans-serif;
+      font-size: 22.5px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+    }
+    .btn-text {
+      font-family: Tahoma, Verdana, "Segoe UI", "Microsoft YaHei", sans-serif;
+      font-size: 15.5px;
+      font-weight: 800;
+      letter-spacing: 0.25px;
+      text-shadow: 0 1px 1px rgba(0, 32, 76, 0.62);
+    }
+    .btn-caption {
+      font-family: Tahoma, Verdana, "Segoe UI", "Microsoft YaHei", sans-serif;
+      font-size: 10.8px;
+      font-weight: 700;
+      letter-spacing: 0.35px;
+    }
+    .start-text {
+      font-family: Tahoma, Verdana, "Segoe UI", "Microsoft YaHei", sans-serif;
+      font-size: 14.2px;
+      font-weight: 700;
+      font-style: italic;
+    }
+    .start-shadow {
+      font-family: Tahoma, Verdana, "Segoe UI", "Microsoft YaHei", sans-serif;
+      font-size: 14.2px;
+      font-weight: 700;
+      font-style: italic;
+    }
+    .task-text {
+      font-family: Tahoma, Verdana, "Segoe UI", sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      text-shadow: 0 1px 1px rgba(0, 30, 90, 0.55);
+    }
+    .tray-text {
+      font-family: Tahoma, Verdana, "Segoe UI", sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.15px;
+      text-shadow: 0 1px 1px rgba(0, 45, 80, 0.5);
+    }
+    .clock-text {
+      font-family: Tahoma, Verdana, "Segoe UI", sans-serif;
+      font-size: 13.2px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-shadow: 0 1px 1px rgba(0, 45, 80, 0.5);
+    }
+
+    .bubble {
+      opacity: 0.88;
+      animation: bubbleRise 11s linear infinite;
+    }
+    .b1 { animation-duration: 12.5s; animation-delay: -1.6s; }
+    .b2 { animation-duration: 10.5s; animation-delay: -6.1s; }
+    .b3 { animation-duration: 9.5s;  animation-delay: -4.8s; }
+    .b4 { animation-duration: 8.6s;  animation-delay: -7.0s; }
+    .b5 { animation-duration: 13.5s; animation-delay: -2.4s; }
+    .b6 { animation-duration: 11.2s; animation-delay: -5.7s; }
+    .b7 { animation-duration: 8.2s;  animation-delay: -3.3s; }
+    .b8 { animation-duration: 7.6s;  animation-delay: -1.1s; }
+
+    .quantum-halo {
+      opacity: 0.7;
+      animation: haloBreathe 2.3s ease-in-out infinite;
+    }
+    .quantum-dot {
+      animation: dotBreathe 2.3s ease-in-out infinite;
+    }
+    .power-glow {
+      opacity: 0.46;
+      animation: buttonGlow 5.6s ease-in-out infinite;
+    }
+
+    @keyframes bubbleRise {
+      0%   { transform: translate(0px, 26px); opacity: 0; }
+      12%  { opacity: 0.86; }
+      45%  { transform: translate(-4px, -4px); opacity: 0.96; }
+      78%  { opacity: 0.82; }
+      100% { transform: translate(5px, -36px); opacity: 0; }
+    }
+    @keyframes dotBreathe {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.42; }
+    }
+    @keyframes haloBreathe {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 0.14; }
+    }
+    @keyframes buttonGlow {
+      0%, 100% { opacity: 0.38; }
+      50% { opacity: 0.6; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bubble, .quantum-halo, .quantum-dot, .power-glow {
+        animation: none;
+      }
+    }
+  ]]></style>
+
+  <!-- Window drop shadow -->
+  <rect x="24" y="17" width="912" height="264" rx="14" fill="#05245a" opacity="0.32" filter="url(#windowShadow)"/>
+
+  <!-- Luna window frame -->
+  <rect x="14" y="6" width="932" height="276" rx="10.5" fill="url(#frameGrad)"/>
+  <rect x="15" y="7" width="930" height="274" rx="9.6" fill="none" stroke="#8fc4ff" stroke-opacity="0.45" stroke-width="1"/>
+
+  <g clip-path="url(#winClip)">
+    <!-- Titlebar -->
+    <rect x="17" y="9" width="926" height="34" fill="url(#titleGrad)"/>
+    <rect x="17" y="9" width="926" height="19" fill="url(#titleShine)"/>
+    <rect x="17" y="9" width="926" height="1" fill="#bfe2ff" opacity="0.55"/>
+    <rect x="17" y="42" width="926" height="1" fill="#00328f" opacity="0.6"/>
+
+    <!-- Original four-colour rounded glass halo emblem -->
+    <g transform="translate(36 26)">
+      <circle r="11.5" fill="#02183a" opacity="0.35" transform="translate(0 1)"/>
+      <circle r="11.5" fill="url(#logoPlate)" stroke="#e8f6ff" stroke-opacity="0.82" stroke-width="1.15"/>
+      <circle r="10" fill="url(#logoHalo)"/>
+      <g fill="none" stroke-width="3" stroke-linecap="round">
+        <path d="M -3.6 -4.4 A 5.7 5.7 0 0 1 3.6 -4.4" stroke="#ff6a3d"/>
+        <path d="M -3.6 -4.4 A 5.7 5.7 0 0 1 3.6 -4.4" stroke="#2bb8ff" transform="rotate(90)"/>
+        <path d="M -3.6 -4.4 A 5.7 5.7 0 0 1 3.6 -4.4" stroke="#8bd94f" transform="rotate(180)"/>
+        <path d="M -3.6 -4.4 A 5.7 5.7 0 0 1 3.6 -4.4" stroke="#ffd23f" transform="rotate(270)"/>
+      </g>
+      <g fill="none" stroke="#ffffff" stroke-width="0.85" stroke-linecap="round" opacity="0.55">
+        <path d="M -3.1 -5.5 A 6.2 6.2 0 0 1 2.2 -6.2"/>
+        <path d="M 4.5 4.4 A 6.2 6.2 0 0 1 0.6 6.25" transform="rotate(0)"/>
+      </g>
+      <circle r="2.05" fill="#fffbe8" opacity="0.94"/>
+      <path d="M -7.6 -4.6 A 8.9 8.9 0 0 1 -1.8 -8.6" fill="none" stroke="#ffffff" stroke-width="1.05" stroke-linecap="round" opacity="0.5"/>
+    </g>
+    <text x="54" y="30.7" class="title-text" fill="#ffffff">BackToTheFuture OS 2026 — Jamie (Kasyou)</text>
+
+    <!-- Window buttons: — □ × -->
+    <g>
+      <rect x="854" y="16.5" width="25" height="21" rx="4" fill="#062c75" opacity="0.28"/>
+      <rect x="854" y="15.5" width="25" height="21" rx="4" fill="url(#winBtnBlue)" stroke="#0b3f9a" stroke-width="1"/>
+      <rect x="855" y="16.4" width="23" height="9.2" rx="3" fill="#ffffff" opacity="0.18"/>
+      <rect x="862.5" y="25.4" width="8" height="2.2" rx="1.1" fill="#ffffff"/>
+
+      <rect x="882" y="16.5" width="25" height="21" rx="4" fill="#062c75" opacity="0.28"/>
+      <rect x="882" y="15.5" width="25" height="21" rx="4" fill="url(#winBtnBlue)" stroke="#0b3f9a" stroke-width="1"/>
+      <rect x="883" y="16.4" width="23" height="9.2" rx="3" fill="#ffffff" opacity="0.18"/>
+      <rect x="891.6" y="21.8" width="8.8" height="7.6" rx="1" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+      <path d="M 891.6 22.8 H 900.4" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+
+      <rect x="910" y="16.5" width="25" height="21" rx="4" fill="#5a1308" opacity="0.32"/>
+      <rect x="910" y="15.5" width="25" height="21" rx="4" fill="url(#winBtnRed)" stroke="#7c190b" stroke-width="1"/>
+      <rect x="911" y="16.4" width="23" height="9.2" rx="3" fill="#ffffff" opacity="0.2"/>
+      <path d="M 918.6 22.2 L 926.4 30 M 926.4 22.2 L 918.6 30" fill="none" stroke="#ffffff" stroke-width="2.25" stroke-linecap="round"/>
+    </g>
+
+    <!-- Frutiger Aero sky and hills -->
+    <g clip-path="url(#contentClip)">
+      <rect x="17" y="43" width="926" height="204" fill="url(#skyGrad)"/>
+      <ellipse cx="806" cy="82" rx="270" ry="168" fill="url(#sunGlow)"/>
+      <ellipse cx="140" cy="96" rx="255" ry="138" fill="url(#leftGlow)"/>
+      <path d="M 17 122 C 122 94 226 98 336 128 C 450 158 548 156 656 129 C 760 104 852 96 943 110 L 943 43 L 17 43 Z" fill="url(#waveTop)" opacity="0.58"/>
+      <path d="M 17 131 C 126 106 222 108 332 134 C 442 160 540 162 648 136 C 754 110 850 100 943 113" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.34"/>
+
+      <!-- Distant, middle and foreground hills -->
+      <path d="M 17 205 C 108 191 182 193 266 199 C 360 206 455 189 545 193 C 632 197 704 203 790 198 C 860 194 905 186 943 184 L 943 247 L 17 247 Z" fill="url(#hillFar)"/>
+      <path d="M 17 205 C 108 191 182 193 266 199 C 360 206 455 189 545 193 C 632 197 704 203 790 198 C 860 194 905 186 943 184" fill="none" stroke="url(#hillRim)" stroke-width="1.3"/>
+      <path d="M 17 220 C 120 206 210 212 310 222 C 430 233 530 210 640 214 C 750 218 850 204 943 212 L 943 247 L 17 247 Z" fill="url(#hillMid)"/>
+      <path d="M 17 220 C 120 206 210 212 310 222 C 430 233 530 210 640 214 C 750 218 850 204 943 212" fill="none" stroke="url(#hillRim)" stroke-width="1.2" opacity="0.7"/>
+      <path d="M 17 234 C 130 220 250 229 380 236 C 520 243 640 226 770 230 C 850 233 905 228 943 225 L 943 247 L 17 247 Z" fill="url(#hillNear)"/>
+      <path d="M 17 234 C 130 220 250 229 380 236 C 520 243 640 226 770 230 C 850 233 905 228 943 225" fill="none" stroke="#e9ffd2" stroke-width="1.2" opacity="0.45"/>
+
+      <!-- Rising translucent glass bubbles -->
+      <g transform="translate(846 88)">
+        <g class="bubble b1">
+          <g transform="scale(25)">
+            <circle r="1.18" fill="url(#bubbleGlow)"/>
+            <circle r="1" fill="url(#bubbleFill)" stroke="url(#bubbleEdge)" stroke-width="0.055"/>
+            <path d="M -0.67 -0.43 A 0.8 0.8 0 0 1 0.14 -0.79" fill="none" stroke="#ffffff" stroke-width="0.1" stroke-linecap="round" opacity="0.82"/>
+            <ellipse cx="-0.5" cy="0.54" rx="0.27" ry="0.105" transform="rotate(-28 -0.5 0.54)" fill="#ffffff" opacity="0.3"/>
+            <circle cx="0.62" cy="-0.58" r="0.065" fill="#ffffff" opacity="0.7"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(598 100)">
+        <g class="bubble b2">
+          <g transform="scale(16)">
+            <circle r="1.2" fill="url(#bubbleGlow)"/>
+            <circle r="1" fill="url(#bubbleFill)" stroke="url(#bubbleEdge)" stroke-width="0.06"/>
+            <path d="M -0.67 -0.43 A 0.8 0.8 0 0 1 0.14 -0.79" fill="none" stroke="#ffffff" stroke-width="0.11" stroke-linecap="round" opacity="0.82"/>
+            <ellipse cx="-0.5" cy="0.54" rx="0.27" ry="0.105" transform="rotate(-28 -0.5 0.54)" fill="#ffffff" opacity="0.3"/>
+            <circle cx="0.62" cy="-0.58" r="0.07" fill="#ffffff" opacity="0.7"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(914 146)">
+        <g class="bubble b3">
+          <g transform="scale(12)">
+            <circle r="1.22" fill="url(#bubbleGlow)"/>
+            <circle r="1" fill="url(#bubbleFill)" stroke="url(#bubbleEdge)" stroke-width="0.065"/>
+            <path d="M -0.67 -0.43 A 0.8 0.8 0 0 1 0.14 -0.79" fill="none" stroke="#ffffff" stroke-width="0.115" stroke-linecap="round" opacity="0.82"/>
+            <ellipse cx="-0.5" cy="0.54" rx="0.27" ry="0.105" transform="rotate(-28 -0.5 0.54)" fill="#ffffff" opacity="0.3"/>
+            <circle cx="0.62" cy="-0.58" r="0.07" fill="#ffffff" opacity="0.7"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(712 78)">
+        <g class="bubble b4">
+          <g transform="scale(8)">
+            <circle r="1.25" fill="url(#bubbleGlow)"/>
+            <circle r="1" fill="url(#bubbleFill)" stroke="url(#bubbleEdge)" stroke-width="0.075"/>
+            <path d="M -0.67 -0.43 A 0.8 0.8 0 0 1 0.14 -0.79" fill="none" stroke="#ffffff" stroke-width="0.13" stroke-linecap="round" opacity="0.82"/>
+            <ellipse cx="-0.5" cy="0.54" rx="0.27" ry="0.105" transform="rotate(-28 -0.5 0.54)" fill="#ffffff" opacity="0.3"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(552 178)">
+        <g class="bubble b5">
+          <g transform="scale(20)">
+            <circle r="1.18" fill="url(#bubbleGlow)"/>
+            <circle r="1" fill="url(#bubbleFill)" stroke="url(#bubbleEdge)" stroke-width="0.058"/>
+            <path d="M -0.67 -0.43 A 0.8 0.8 0 0 1 0.14 -0.79" fill="none" stroke="#ffffff" stroke-width="0.105" stroke-linecap="round" opacity="0.82"/>
+            <ellipse cx="-0.5" cy="0.54" rx="0.27" ry="0.105" transform="rotate(-28 -0.5 0.54)" fill="#ffffff" opacity="0.3"/>
+            <circle cx="0.62" cy="-0.58" r="0.065" fill="#ffffff" opacity="0.7"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(886 192)">
+        <g class="bubble b6">
+          <g transform="scale(11)">
+            <circle r="1.22" fill="url(#bubbleGlow)"/>
+            <circle r="1" fill="url(#bubbleFill)" stroke="url(#bubbleEdge)" stroke-width="0.068"/>
+            <path d="M -0.67 -0.43 A 0.8 0.8 0 0 1 0.14 -0.79" fill="none" stroke="#ffffff" stroke-width="0.12" stroke-linecap="round" opacity="0.82"/>
+            <ellipse cx="-0.5" cy="0.54" rx="0.27" ry="0.105" transform="rotate(-28 -0.5 0.54)" fill="#ffffff" opacity="0.3"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(644 186)">
+        <g class="bubble b7">
+          <g transform="scale(7)">
+            <circle r="1.28" fill="url(#bubbleGlow)"/>
+            <circle r="1" fill="url(#bubbleFill)" stroke="url(#bubbleEdge)" stroke-width="0.085"/>
+            <path d="M -0.67 -0.43 A 0.8 0.8 0 0 1 0.14 -0.79" fill="none" stroke="#ffffff" stroke-width="0.14" stroke-linecap="round" opacity="0.82"/>
+            <ellipse cx="-0.5" cy="0.54" rx="0.27" ry="0.105" transform="rotate(-28 -0.5 0.54)" fill="#ffffff" opacity="0.3"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(772 196)">
+        <g class="bubble b8">
+          <g transform="scale(5.5)">
+            <circle r="1.32" fill="url(#bubbleGlow)"/>
+            <circle r="1" fill="url(#bubbleFill)" stroke="url(#bubbleEdge)" stroke-width="0.095"/>
+            <path d="M -0.67 -0.43 A 0.8 0.8 0 0 1 0.14 -0.79" fill="none" stroke="#ffffff" stroke-width="0.15" stroke-linecap="round" opacity="0.82"/>
+          </g>
+        </g>
+      </g>
+
+      <rect x="17" y="43" width="926" height="1.2" fill="#ffffff" opacity="0.58"/>
+    </g>
+
+    <!-- Left: bilingual hero copy -->
+    <rect x="54" y="61" width="3.6" height="10" rx="1.8" fill="url(#tagAccent)"/>
+    <text x="63.5" y="70.5" class="kicker" fill="#08466e">FRONTEND · CREATIVE WEB · VIBECODING</text>
+    <text x="54" y="110" class="headline" fill="#052f56">Hi, I'm Jamie (Kasyou)</text>
+    <text x="54" y="137" class="subtitle" fill="#0a4d7b">Frontend Developer · Retro-Futurism &amp; Creative Web</text>
+    <rect x="40" y="160" width="5" height="24" rx="2.5" fill="url(#tagAccent)"/>
+    <text x="54" y="181" class="tagline" fill="#073a62">把未来过成过去想象中的样子</text>
+
+    <!-- Right: glass power button -->
+    <ellipse class="power-glow" cx="764" cy="138" rx="166" ry="52" fill="url(#btnGlow)"/>
+    <rect x="641" y="116" width="248" height="54" rx="27" fill="#04386e" opacity="0.4" filter="url(#btnShadow)"/>
+    <rect x="640" y="110" width="248" height="54" rx="27" fill="url(#powerBtn)" stroke="url(#btnRim)" stroke-width="1.6"/>
+    <rect x="642.2" y="112.2" width="243.6" height="49.6" rx="24.8" fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1"/>
+    <rect x="649" y="113.2" width="230" height="23" rx="11.5" fill="url(#btnGloss)"/>
+    <path d="M 666 119.5 C 702 114.3 829 114.3 864 119.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+    <circle cx="659" cy="120.2" r="1.8" fill="#ffffff" opacity="0.62"/>
+    <text x="764" y="142.6" text-anchor="middle" class="btn-text" fill="#ffffff">▶ Power On OS 2026</text>
+    <text x="764" y="184" text-anchor="middle" class="btn-caption" fill="#064872">2003 设计 · 2026 运行 · 点击启动未来</text>
+
+    <!-- Bottom mini taskbar -->
+    <rect x="17" y="247" width="926" height="32" fill="url(#taskGrad)"/>
+    <rect x="17" y="247" width="926" height="14" fill="url(#glossWhite)" opacity="0.32"/>
+    <rect x="17" y="247" width="926" height="1" fill="#a9d6ff" opacity="0.6"/>
+
+    <!-- Start pill -->
+    <rect x="24.5" y="252.5" width="72" height="24.5" rx="12.25" fill="#0b356f" opacity="0.38" filter="url(#startShadow)"/>
+    <rect x="23" y="250.5" width="72" height="24.5" rx="12.25" fill="url(#startGrad)" stroke="#1c7b2f" stroke-width="1"/>
+    <rect x="27" y="251.7" width="64" height="10.5" rx="5.25" fill="url(#glossWhite)" opacity="0.72"/>
+    <rect x="35.5" y="257" width="5.2" height="5.2" rx="1.3" fill="#ff6a3d"/>
+    <rect x="41.9" y="257" width="5.2" height="5.2" rx="1.3" fill="#ffd23f"/>
+    <rect x="35.5" y="263.4" width="5.2" height="5.2" rx="1.3" fill="#2bb8ff"/>
+    <rect x="41.9" y="263.4" width="5.2" height="5.2" rx="1.3" fill="#8bd94f"/>
+    <text x="51.5" y="268.1" class="start-shadow" fill="#0a4a1f" opacity="0.6">开始</text>
+    <text x="51.5" y="267" class="start-text" fill="#ffffff">开始</text>
+
+    <!-- Active task tab -->
+    <rect x="103" y="250.5" width="212" height="25" rx="5" fill="url(#taskTabGrad)" stroke="#a3ccff" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="105" y="251.6" width="208" height="9" rx="4" fill="url(#glossWhite)" opacity="0.55"/>
+    <rect x="116" y="256.2" width="4.8" height="4.8" rx="1.2" fill="#ffd23f" opacity="0.95"/>
+    <rect x="121.8" y="256.2" width="4.8" height="4.8" rx="1.2" fill="#8bd94f" opacity="0.95"/>
+    <rect x="116" y="262" width="4.8" height="4.8" rx="1.2" fill="#2bb8ff" opacity="0.95"/>
+    <rect x="121.8" y="262" width="4.8" height="4.8" rx="1.2" fill="#ff6a3d" opacity="0.95"/>
+    <text x="134" y="267" class="task-text" fill="#eef8ff">BackToTheFuture OS 2026</text>
+
+    <!-- System tray: clock + Quantum Link -->
+    <rect x="736" y="250.5" width="200" height="25" rx="5.5" fill="url(#trayGrad)" stroke="#bfe9ff" stroke-opacity="0.5" stroke-width="1"/>
+    <rect x="738" y="251.6" width="196" height="9" rx="4.5" fill="url(#glossWhite)" opacity="0.52"/>
+    <circle class="quantum-halo" cx="751" cy="263.2" r="6.2" fill="#7ff5e0"/>
+    <circle class="quantum-dot" cx="751" cy="263.2" r="3.2" fill="#a8fff0" stroke="#effffd" stroke-width="0.85"/>
+    <text x="761" y="267" class="tray-text" fill="#f4fdff">Quantum Link Online</text>
+    <rect x="884.5" y="255" width="1" height="16" fill="#ffffff" opacity="0.28"/>
+    <text x="909" y="267" text-anchor="middle" class="clock-text" fill="#ffffff">2026</text>
+  </g>
+
+  <!-- Inner frame bevel -->
+  <rect x="17" y="9" width="926" height="270" rx="7.5" fill="none" stroke="#ffffff" stroke-opacity="0.36" stroke-width="1"/>
+</svg>
