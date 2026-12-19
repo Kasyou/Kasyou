@@ -40,7 +40,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - [在不装任何依赖的情况下，造一台 2003 年的未来电脑](https://jamie-os-2026.netlify.app/#/post/2003-future-os) (2026-12-17)
-- [写给 2026 年的时空来信](https://jamie-os-2026.netlify.app/#/post/letter-to-2026) (2026-12-12)
+- [Workbench：十件零账号、零依赖的浏览器创意小乐器](https://jamie-os-2026.netlify.app/#/post/workbench) (2026-12-16)
+- [VibeView：给 Claude Code 外接一块实时渲染架构图的浏览器白板](https://jamie-os-2026.netlify.app/#/post/vibeview) (2026-12-15)
+- [MCPX：一个 TypeScript 函数就是一个 MCP Tool](https://jamie-os-2026.netlify.app/#/post/mcpx) (2026-12-14)
+- [从 CoBoard 到 CoBoard 2.0：当协作看板长出「懂权限的 AI 提案 Agent」](https://jamie-os-2026.netlify.app/#/post/coboard) (2026-12-13)
 
 <!-- BLOG-POST-LIST:END -->
 
